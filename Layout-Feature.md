@@ -60,4 +60,4 @@ So you can focus on what you really care in the specific file, no need to write 
 
 ### You get the preview right away
 
-![Tex Workshop with Layout Feature](blob:https://pasteboard.co/6ed69e56-2b45-409e-8caf-b24aa917dedf)
+![Tex Workshop with Layout Feature](https://cdn.pa-ca.me/0720c0c9-17e1-463f-8430-537eff108f1e.png)
